@@ -4,7 +4,7 @@
 
 ![RETAILMART DASHBOARD](https://github.com/thamaraikannan1722/RetailMart-Sales-Analysis/blob/0b7c011ba7619504cc569431e9a1452410fd0ac4/POWER%20BI/1.SUMMARY.jpeg)
 
-📌 1. Project Overview
+ Global Project Overview
 
 RetailMart Country Sales Analysis is a data analytics project that explores retail sales transactions across six countries:
 
