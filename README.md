@@ -2,7 +2,7 @@
 
 📊 A Data Analytics Project Using SQL, PostgreSQL & Power BI
 
----
+![RETAILMART DASHBOARD]()
 
 📌 1. Project Overview
 
