@@ -2,7 +2,7 @@
 
 📊 A Data Analytics Project Using SQL, PostgreSQL & Power BI
 
-![RETAILMART DASHBOARD]()
+![RETAILMART DASHBOARD](https://github.com/thamaraikannan1722/RetailMart-Sales-Analysis/blob/0b7c011ba7619504cc569431e9a1452410fd0ac4/POWER%20BI/1.SUMMARY.jpeg)
 
 📌 1. Project Overview
 
